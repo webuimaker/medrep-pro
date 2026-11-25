@@ -755,14 +755,19 @@
       "specialty": "General Physician"
     },
     {
-      "status": "Active",
-      "name": "Dr ML Agarwal ",
-      "specialty": "Orthopaedics",
       "products": [
         "COCEF-AZ-LB",
         "Tripcos-D",
         "COSTUS Syrup"
-      ]
+      ],
+      "city": "Gaya",
+      "name": "Dr ML Agarwal ",
+      "qualification": "Ortho ",
+      "state": "Bihar",
+      "status": "Active",
+      "catalog": "ortho",
+      "hospital": "ML Agarwal ",
+      "specialty": "Orthopaedics"
     }
   ]
 }
