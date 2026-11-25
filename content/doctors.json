@@ -753,6 +753,16 @@
       "catalog": "general",
       "hospital": "Makhdumpur",
       "specialty": "General Physician"
+    },
+    {
+      "status": "Active",
+      "name": "Dr ML Agarwal ",
+      "specialty": "Orthopaedics",
+      "products": [
+        "COCEF-AZ-LB",
+        "Tripcos-D",
+        "COSTUS Syrup"
+      ]
     }
   ]
 }
